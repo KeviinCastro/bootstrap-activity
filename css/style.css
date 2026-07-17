@@ -1,0 +1,75 @@
+/* ======================================================
+   PAGE STYLING
+====================================================== */
+
+body {
+    background: url("../images/gradient-background.avif") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+#pageTitle {
+    color: #fff;
+}
+
+/* ======================================================
+   MOVIE CARDS
+====================================================== */
+
+.card {
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Movie Posters */
+.card-img-top {
+    height: 380px;
+    object-fit: cover;
+}
+
+/* Space between cards */
+.row > div {
+    margin-bottom: 20px;
+}
+
+/* ======================================================
+   REVIEW MODAL
+====================================================== */
+
+.form-label {
+    color: #000;
+}
+
+/* Star Rating */
+#star-rating i {
+    font-size: 2rem;
+    color: #ffc107;
+    cursor: pointer;
+    margin-right: 5px;
+    transition: transform 0.2s ease;
+}
+
+#star-rating i:hover {
+    transform: scale(1.2);
+}
+
+/* ======================================================
+   REVIEWS SECTION
+====================================================== */
+
+#reviewsHeading {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+
+    /* Keeps heading visible when scrolling */
+    scroll-margin-top: 80px;
+}
+
+/* Add spacing between review buttons */
+.view-review-btn {
+    margin-top: 10px;
+}
